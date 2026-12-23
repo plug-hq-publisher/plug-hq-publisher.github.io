@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Plug HQ Publisher</title>
+<meta name="description" content="A Windows desktop app that uploads its operator's own videos to the operator's own YouTube channels and reads how they perform.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="name" href="./">Plug HQ Publisher</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="terms.html">Terms of use</a>
+</header>
+<main>
+<h1>Plug HQ Publisher</h1>
+<p class="lead">Plug HQ Publisher is a Windows desktop app. It uploads its operator's own finished videos to the operator's own YouTube channels, and reads how those videos perform.</p>
+<p>Plug HQ operates the app for its own channels. There is no public sign-up, and the app does not work with anyone else's channel.</p>
+
+<h2>What the app does</h2>
+<ul>
+<li>Checks a finished video file before upload: format, length, sound, title, description and thumbnail.</li>
+<li>Uploads the video to the channel the operator chose, always as <strong>private</strong>.</li>
+<li>Sets the title, description, tags and thumbnail, and passes on the operator's declarations: made for kids, altered or synthetic content, and paid promotion.</li>
+<li>Prevents the same video from being uploaded twice.</li>
+<li>Checks that YouTube received and processed the video correctly.</li>
+<li>Reads the channel's own performance reports, so the operator can see what viewers liked and plan the next videos.</li>
+</ul>
+<p>A video stays private until the operator releases it. The operator can also allow release dates. YouTube then makes the video public on the date the operator set. This option is off by default.</p>
+<p>The app does not delete videos, write comments, or change videos that are already public.</p>
+
+<h2>Why the app asks for access to a Google account</h2>
+<p>The operator signs in on Google's own page and approves three permissions for each channel. The app never sees the Google password.</p>
+<dl>
+<div><dt>Upload videos</dt><dd>To upload a video to the operator's channel and set its thumbnail.</dd><dd class="meta"><code>youtube.upload</code></dd></div>
+<div><dt>View the YouTube account</dt><dd>To confirm that the right channel is connected, find videos that are already there, check the state of an upload, and read view and subscriber counts.</dd><dd class="meta"><code>youtube.readonly</code></dd></div>
+<div><dt>View YouTube Analytics reports</dt><dd>To read performance figures for the operator's own channels, such as views and watch time.</dd><dd class="meta"><code>yt-analytics.readonly</code></dd></div>
+</dl>
+<p>The data stays on the operator's computer. It is not sold, shared or used for advertising. The <a href="privacy.html">privacy policy</a> explains what is stored, for how long, and how to remove it.</p>
+
+<h2>Contact</h2>
+<p>Questions about the app can be asked on the <a href="https://github.com/plug-hq-publisher/plug-hq-publisher.github.io/issues">public question page on GitHub</a>. Please don't post personal details there. The support address is also shown in Google's sign-in window for this app.</p>
+</main>
+<footer>
+<p>Plug HQ Publisher uses YouTube API Services. It is not made, endorsed or sponsored by Google or YouTube.</p>
+</footer>
+</body>
+</html>
